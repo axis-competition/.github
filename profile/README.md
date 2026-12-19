@@ -1,43 +1,119 @@
-<p align="center"><a href="https://axis-competition.github.io/axis-2026/"><img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems — Batch 1, GALAKSI 2026 Frontend Development Competition." width="100%"></a></p>
+<div align="center">
 
-<p align="center"><strong>Application eXcellence in Information Systems</strong><br>Kompetisi mahasiswa untuk membangun solusi web bagi organisasi dan dunia usaha.</p>
+<a href="https://axis-competition.github.io/axis-2026/">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems — Batch 1, GALAKSI 2026 Frontend Development Competition." width="100%">
+</a>
 
-<p align="center"><a href="https://forms.gle/5QWPv4pqVaXKXz3i7"><strong>Daftar tim</strong></a>　·　<a href="https://axis-competition.github.io/axis-2026/guidebook.html"><strong>Baca guidebook</strong></a>　·　<a href="https://forms.gle/z6LmuzqaYRqVUZaNA"><strong>Kumpulkan karya</strong></a></p>
+<br/><br/>
 
-## Batch 1 · Frontend Development Competition
+<a href="https://axis-competition.github.io/axis-2026/">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-typing.svg" alt="AXIS 2026 Live Status & Tagline" width="100%">
+</a>
 
-Edisi perdana AXIS hadir dalam rangkaian **GALAKSI 2026**. Pilih satu masalah organisasi atau bisnis, lalu bangun antarmuka responsif yang memungkinkan pengguna menyelesaikan tugasnya. Framework frontend bebas. Tim dapat menggunakan data simulasi atau API.
+<br/><br/>
 
-> *Empowering Organizations & Digital Enterprises through Innovative and User-Centered Web Interfaces.*
+[![Portal Resmi](https://img.shields.io/badge/Portal_Website-axis--2026-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axis-competition.github.io/axis-2026/)
+[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-171717?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
+[![Daftar Tim](https://img.shields.io/badge/Daftar_Tim-Extended_25_Des-16a34a?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
+[![Kumpulkan Karya](https://img.shields.io/badge/Kumpulkan_Karya-Submit-262626?style=for-the-badge&logo=github&logoColor=white)](https://forms.gle/z6LmuzqaYRqVUZaNA)
+[![WhatsApp Panitia](https://img.shields.io/badge/Panitia-WhatsApp-0a0a0a?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/6285181079659)
 
-| Peserta | Komposisi tim | Biaya pendaftaran |
+</div>
+
+<br/>
+
+> [!IMPORTANT]
+> **Tema Resmi Batch 1:** *"Empowering Organizations & Digital Enterprises through Innovative and User-Centered Web Interfaces."*
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
+
+## 🚀 Batch 1 · Frontend Development Competition
+
+Edisi perdana **AXIS** *(Application eXcellence in Information Systems)* hadir dalam rangkaian resmi **GALAKSI 2026**. Peserta ditantang merancang dan membangun antarmuka web yang responsif, fungsional, dan berorientasi pada penyelesaian masalah nyata organisasi maupun dunia usaha.
+
+### 👥 Ketentuan Peserta
+
+| Aspek | Ketentuan |
+| :--- | :--- |
+| 🎓 **Peserta** | Mahasiswa aktif jenjang **S1** PTN/PTS seluruh Indonesia (lintas prodi/angkatan diperbolehkan) |
+| 🧑‍🤝‍🧑 **Komposisi Tim** | **2 sampai 4 orang** dari perguruan tinggi yang sama |
+| 💳 **Biaya Pendaftaran** | **Rp50.000,-** per tim |
+| 💻 **Teknologi Frontend** | **Bebas** (HTML/CSS/JS native atau framework seperti React, Vue, Tailwind, Bootstrap, dll.) |
+| 🔌 **Sumber Data** | Data simulasi / JSON lokal, penyimpanan browser, atau API |
+
+<br/>
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-0a0a0a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-0a0a0a?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0a0a0a?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+
+</div>
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
+
+## 🎯 Kategori Studi Kasus
+
+Pilih **satu** kategori sebagai fokus solusi aplikasi web tim Anda:
+
+| Kode | Kategori Karya | Fokus & Contoh Interaksi Pengguna |
+| :---: | :--- | :--- |
+| 🏢 **A** | **Business & Enterprise Digitalization** | Menelusuri katalog produk, mencatat transaksi, dan memantau persediaan stok. |
+| 🏛️ **B** | **Organizational Management & Governance** | Mengajukan layanan administrasi, alur persetujuan, dan melacak status permohonan. |
+| 🤝 **C** | **Collaborative Digital Enterprise Platform** | Membagi penugasan tim, memantau progres proyek, dan ringkasan aktivitas. |
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
+
+## 📅 Jadwal Pelaksanaan Batch 1
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg" alt="Timeline Batch 1 AXIS 2026" width="100%">
+
+<br/>
+
+| Tahap | Rentang Waktu | Keterangan |
 | :--- | :--- | :--- |
-| Mahasiswa aktif S1 seluruh Indonesia | 2 sampai 4 orang dari satu perguruan tinggi, boleh lintas prodi dan angkatan | Rp50.000 per tim |
+| 📢 **Publikasi Lomba** | 20 November 2026 | Rilis portal resmi & buku panduan peserta |
+| 📝 **Pendaftaran Tim *(Diperpanjang)*** | **20 November – 25 Desember 2026** | Pengisian formulir registrasi & pembayaran biaya pendaftaran |
+| 🛠️ **Pengembangan & Pengumpulan *(Diperpanjang)*** | **20 November – 25 Desember 2026, 23.59 WIB** | Batas akhir submisi website, repositori, PDF, dan video |
+| ⚖️ **Masa Penilaian** | **26–27 Desember 2026** | Evaluasi komprehensif oleh dewan juri |
+| 🏆 **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | Pengumuman juara pada acara puncak **GALAKSI 2026** |
 
-### Pilih satu kategori karya
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
 
-| Kategori | Contoh interaksi pengguna |
-| :--- | :--- |
-| **A · Business & Enterprise Digitalization** | Menelusuri katalog produk dan memantau persediaan. |
-| **B · Organizational Management & Governance** | Mengajukan layanan dan melacak status permohonan. |
-| **C · Collaborative Digital Enterprise Platform** | Membagi tugas dan memantau progres proyek tim. |
+## 📦 Berkas Pengumpulan & Sumber Daya
 
-### Jadwal Batch 1
+<details open>
+<summary><b>📋 Klik untuk lihat rincian 3 luaran wajib saat pengumpulan karya</b></summary>
 
-| Tahap | Waktu |
-| :--- | :--- |
-| Publikasi | 20 November 2026 |
-| Pendaftaran *(Diperpanjang)* | **20 November – 25 Desember 2026** |
-| Pengembangan dan pengumpulan *(Diperpanjang)* | **20 November – 25 Desember 2026, pukul 23.59 WIB** |
-| Masa penilaian | **26–27 Desember 2026** |
-| Pengumuman di acara puncak GALAKSI | **Senin, 28 Desember 2026** |
+1. 🌐 **Live Deployment & Repositori GitHub Publik** — Website aktif yang bisa diuji juri + source code rapi berbasis [`submission-template`](https://github.com/axis-competition/submission-template) lengkap dengan `README.md`.
+2. 📄 **Dokumen Ringkasan Karya (PDF 3–5 Halaman)** — Memuat identitas tim, masalah, target pengguna, alur interaksi, rancangan layar, teknologi, dan tangkapan layar implementasi.
+3. 🎥 **Video Demonstrasi (Maks. 3 Menit)** — Simulasi fitur nyata pada website berjalan (YouTube / Google Drive berstatus *Public* atau *Unlisted*).
 
-**Berkas pengumpulan.** Sertakan website aktif, repositori GitHub publik dengan README, ringkasan PDF 3 sampai 5 halaman, dan video demo maksimal 3 menit.
+</details>
 
-[Gunakan template peserta](https://github.com/axis-competition/submission-template) · [Lihat repositori Batch 1](https://github.com/axis-competition/axis-2026) · [Hubungi panitia](https://wa.me/6285181079659)
+<br/>
 
----
+<div align="center">
 
-### Rencana Batch 2 · Web Development Competition
+[![Gunakan Template](https://img.shields.io/badge/Use_Template-submission--template-0a0a0a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/axis-competition/submission-template)
+[![Repo Batch 1](https://img.shields.io/badge/Repository-axis--2026-171717?style=for-the-badge&logo=git&logoColor=white)](https://github.com/axis-competition/axis-2026)
+[![Guidebook MD](https://img.shields.io/badge/Read-GUIDEBOOK.md-262626?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/axis-competition/axis-2026/blob/main/GUIDEBOOK.md)
+[![Hubungi Panitia](https://img.shields.io/badge/Contact-0851--8107--9659-0a0a0a?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/6285181079659)
 
-Untuk edisi kedua, panitia berharap dapat menyelenggarakan AXIS secara mandiri dengan cakupan pengembangan aplikasi web yang lebih luas. Format Batch 2 masih dalam tahap perencanaan.
+</div>
+
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
+
+## 🌱 Rencana Batch 2 · Web Development Competition
+
+> Untuk edisi kedua, panitia berencana menyelenggarakan **AXIS** secara mandiri dengan cakupan pengembangan aplikasi web yang lebih luas (*full-stack*). Format dan jadwal Batch 2 masih dalam tahap perencanaan.
+
+<div align="center">
+  <sub>© 2026 <strong>AXIS — Application eXcellence in Information Systems</strong> · GALAKSI 2026</sub>
+</div>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="100%" role="img" aria-label="AXIS 2026 Status & Tagline">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="50%" stop-color="#0d0d0d"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="62" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .phrase { opacity: 0; }
+      .p1 { animation: cycle1 12s infinite ease-in-out; }
+      .p2 { animation: cycle2 12s infinite ease-in-out; }
+      .p3 { animation: cycle3 12s infinite ease-in-out; }
+      .blink { animation: cursorBlink 1s step-end infinite; }
+      .ping { transform-origin: 28px 32px; animation: pingAnim 2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+      .sweep { animation: sweepMove 4.5s linear infinite; }
+
+      @keyframes cycle1 {
+        0%, 3% { opacity: 0; transform: translateY(6px); }
+        7%, 29% { opacity: 1; transform: translateY(0); }
+        33%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle2 {
+        0%, 33% { opacity: 0; transform: translateY(6px); }
+        37%, 62% { opacity: 1; transform: translateY(0); }
+        66%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle3 {
+        0%, 66% { opacity: 0; transform: translateY(6px); }
+        70%, 95% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cursorBlink {
+        0%, 50% { opacity: 1; }
+        50.01%, 100% { opacity: 0; }
+      }
+      @keyframes pingAnim {
+        0% { transform: scale(1); opacity: 0.75; }
+        80%, 100% { transform: scale(2.6); opacity: 0; }
+      }
+      @keyframes sweepMove {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="62" rx="10" fill="url(#bgGrad)" stroke="#262626" stroke-width="1.2"/>
+
+  <g clip-path="url(#cardClip)">
+    <rect class="sweep" x="0" y="1" width="220" height="1.5" fill="url(#sweepGrad)"/>
+    <rect class="sweep" x="0" y="61.5" width="220" height="1.5" fill="url(#sweepGrad)"/>
+  </g>
+
+  <!-- Live status badge -->
+  <rect x="16" y="17" width="142" height="30" rx="15" fill="#141414" stroke="#2a2a2a" stroke-width="1"/>
+  <circle class="ping" cx="31" cy="32" r="4" fill="#22c55e"/>
+  <circle cx="31" cy="32" r="4" fill="#22c55e"/>
+  <text x="44" y="36" fill="#e5e5e5" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">OPEN · 25 DES</text>
+
+  <!-- Separator -->
+  <line x1="174" y1="20" x2="174" y2="44" stroke="#262626" stroke-width="1"/>
+
+  <!-- Animated cycling phrases -->
+  <g class="phrase p1">
+    <text x="194" y="37" fill="#ffffff" font-size="15.5" font-weight="600" letter-spacing="0.2" class="sans">
+      Batch 1 · Frontend Development Competition — GALAKSI 2026
+    </text>
+  </g>
+  <g class="phrase p2">
+    <text x="194" y="37" fill="#f5f5f5" font-size="15.5" font-weight="600" letter-spacing="0.2" class="sans">
+      "Where Innovation Meets Web Technology"
+    </text>
+  </g>
+  <g class="phrase p3">
+    <text x="194" y="37" fill="#ffffff" font-size="15.5" font-weight="600" letter-spacing="0.2" class="sans">
+      Pendaftaran &amp; Submisi Karya Diperpanjang hingga 25 Desember 2026
+    </text>
+  </g>
+
+  <!-- Right terminal tag + cursor -->
+  <text x="860" y="36" text-anchor="end" fill="#737373" font-size="12" class="mono">
+    &lt;AXIS /&gt;<tspan class="blink" fill="#ffffff">_</tspan>
+  </text>
+</svg>
