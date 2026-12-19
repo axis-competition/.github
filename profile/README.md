@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems — Batch 1, GALAKSI 2026 Frontend Development Competition." width="100%">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems, Batch 1 GALAKSI 2026 Frontend Development Competition." width="100%">
 </a>
 
 <br/><br/>
@@ -91,9 +91,9 @@ Pilih **satu** kategori sebagai fokus solusi aplikasi web tim Anda:
 <details open>
 <summary><b>📋 Klik untuk lihat rincian 3 luaran wajib saat pengumpulan karya</b></summary>
 
-1. 🌐 **Live Deployment & Repositori GitHub Publik** — Website aktif yang bisa diuji juri + source code rapi berbasis [`submission-template`](https://github.com/axis-competition/submission-template) lengkap dengan `README.md`.
-2. 📄 **Dokumen Ringkasan Karya (PDF 3–5 Halaman)** — Memuat identitas tim, masalah, target pengguna, alur interaksi, rancangan layar, teknologi, dan tangkapan layar implementasi.
-3. 🎥 **Video Demonstrasi (Maks. 3 Menit)** — Simulasi fitur nyata pada website berjalan (YouTube / Google Drive berstatus *Public* atau *Unlisted*).
+1. 🌐 **Live Deployment & Repositori GitHub Publik**: Website aktif yang bisa diuji juri + source code rapi berbasis [`submission-template`](https://github.com/axis-competition/submission-template) lengkap dengan `README.md`.
+2. 📄 **Dokumen Ringkasan Karya (PDF 3–5 Halaman)**: Memuat identitas tim, masalah, target pengguna, alur interaksi, rancangan layar, teknologi, dan tangkapan layar implementasi.
+3. 🎥 **Video Demonstrasi (Maks. 3 Menit)**: Simulasi fitur nyata pada website berjalan (YouTube / Google Drive berstatus *Public* atau *Unlisted*).
 
 </details>
 
@@ -115,5 +115,5 @@ Pilih **satu** kategori sebagai fokus solusi aplikasi web tim Anda:
 > Untuk edisi kedua, panitia berencana menyelenggarakan **AXIS** secara mandiri dengan cakupan pengembangan aplikasi web yang lebih luas (*full-stack*). Format dan jadwal Batch 2 masih dalam tahap perencanaan.
 
 <div align="center">
-  <sub>© 2026 <strong>AXIS — Application eXcellence in Information Systems</strong> · GALAKSI 2026</sub>
+  <sub>© 2026 <strong>AXIS (Application eXcellence in Information Systems)</strong> · GALAKSI 2026</sub>
 </div>
