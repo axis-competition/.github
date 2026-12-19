@@ -1,4 +1,4 @@
-<p align="center"><a href="https://axis-competition.github.io/axis-2026/"><img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.png" alt="AXIS. Batch 1, GALAKSI 2026. Frontend Development Competition. Where Innovation Meets Web Technology." width="100%"></a></p>
+<p align="center"><a href="https://axis-competition.github.io/axis-2026/"><img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-banner.jpg" alt="AXIS. Application eXcellence in Information Systems — Batch 1, GALAKSI 2026 Frontend Development Competition." width="100%"></a></p>
 
 <p align="center"><strong>Application eXcellence in Information Systems</strong><br>Kompetisi mahasiswa untuk membangun solusi web bagi organisasi dan dunia usaha.</p>
 
@@ -27,10 +27,10 @@ Edisi perdana AXIS hadir dalam rangkaian **GALAKSI 2026**. Pilih satu masalah or
 | Tahap | Waktu |
 | :--- | :--- |
 | Publikasi | 20 November 2026 |
-| Pendaftaran | 20 sampai 30 November 2026 |
-| Pengembangan dan pengumpulan | 20 November sampai **9 Desember 2026, pukul 23.59 WIB** |
-| Penjurian | 10 sampai 11 Desember 2026 |
-| Pengumuman di acara puncak GALAKSI | **12 Desember 2026** |
+| Pendaftaran *(Diperpanjang)* | **20 November – 25 Desember 2026** |
+| Pengembangan dan pengumpulan *(Diperpanjang)* | **20 November – 25 Desember 2026, pukul 23.59 WIB** |
+| Masa penilaian | **26–27 Desember 2026** |
+| Pengumuman di acara puncak GALAKSI | **Senin, 28 Desember 2026** |
 
 **Berkas pengumpulan.** Sertakan website aktif, repositori GitHub publik dengan README, ringkasan PDF 3 sampai 5 halaman, dan video demo maksimal 3 menit.
 
