@@ -7,15 +7,15 @@
 <br/><br/>
 
 <a href="https://axis-competition.github.io/axis-2026/">
-  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-status.svg" alt="AXIS 2026 Live Status and Tagline" width="100%">
+  <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-status.svg?v=2" alt="AXIS 2026 Live Status - Masa Penjurian" width="100%">
 </a>
 
 <br/><br/>
 
 [![Portal Web](https://img.shields.io/badge/Website-axis--2026-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axis-competition.github.io/axis-2026/)
-[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-171717?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
-[![Status Pendaftaran](https://img.shields.io/badge/Daftar_Tim-Extended_25_Des-16a34a?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/5QWPv4pqVaXKXz3i7)
-[![Target Peserta](https://img.shields.io/badge/Peserta-Mahasiswa_S1-0a0a0a?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/axis-competition/axis-2026)
+[![Status](https://img.shields.io/badge/Status-Masa_Penjurian-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://axis-competition.github.io/axis-2026/)
+[![Peserta](https://img.shields.io/badge/Peserta-45_Tim_%C2%B7_16_Kampus-171717?style=for-the-badge&logo=academia&logoColor=white)](https://axis-competition.github.io/axis-2026/)
+[![Guidebook](https://img.shields.io/badge/Guidebook-Online_Reader-262626?style=for-the-badge&logo=gitbook&logoColor=white)](https://axis-competition.github.io/axis-2026/guidebook.html)
 
 </div>
 
@@ -38,17 +38,17 @@ Repositori ini menyimpan konfigurasi profil publik organisasi GitHub **[`axis-co
 
 ## 📅 Jadwal Pelaksanaan Batch 1
 
-<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg" alt="Timeline Batch 1 AXIS 2026" width="100%">
+<img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-timeline-bar.svg?v=2" alt="Timeline Batch 1 AXIS 2026 - Masa Penjurian" width="100%">
 
 <br/>
 
-| No | Tahap Kegiatan | Rentang Waktu | Deskripsi Singkat |
-| :-: | :--- | :--- | :--- |
-| **01** | **Publikasi Lomba Resmi** | 20 November 2026 | Pembukaan sosialisasi kompetisi & rilis buku panduan |
-| **02** | **Pendaftaran Tim *(Diperpanjang)*** | **20 November – 25 Desember 2026** | Pengisian formulir pendaftaran & pembayaran biaya registrasi |
-| **03** | **Pengembangan & Pengumpulan Karya *(Diperpanjang)*** | **20 November – 25 Desember 2026** | Masa pengerjaan karya (Deadline: **25 Desember 2026, 23.59 WIB**) |
-| **04** | **Masa Penilaian** | **26–27 Desember 2026** | Evaluasi live website, repositori GitHub, dokumen PDF & video demo |
-| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | Pengumuman pemenang pada Acara Puncak GALAKSI 2026 |
+| No | Tahap Kegiatan | Rentang Waktu | Status | Deskripsi Singkat |
+| :-: | :--- | :--- | :---: | :--- |
+| **01** | **Publikasi Lomba Resmi** | 20 November 2026 | ✅ Selesai | Pembukaan sosialisasi kompetisi & rilis buku panduan |
+| **02** | **Pendaftaran Tim *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | 45 tim terdaftar dari 16 perguruan tinggi (5 pulau) |
+| **03** | **Pengembangan & Pengumpulan Karya *(Diperpanjang)*** | 20 November – 25 Desember 2026 | ✅ Ditutup | Penyerahan karya (Deadline: 25 Desember 2026, 23.59 WIB) |
+| **04** | **Masa Penilaian** | **26–27 Desember 2026** | 🟡 **Berlangsung** | Evaluasi live website, repositori GitHub, dokumen PDF & video demo |
+| **05** | **Pengumuman Pemenang** | **Senin, 28 Desember 2026** | ⏳ Mendatang | Pengumuman pemenang pada Acara Puncak GALAKSI 2026 |
 
 <img src="https://raw.githubusercontent.com/axis-competition/.github/main/profile/axis-divider.svg" alt="" width="100%">
 
