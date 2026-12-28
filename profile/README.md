@@ -10,7 +10,7 @@
 
 Kompetisi pengembangan aplikasi web bagi mahasiswa Indonesia.
 
-[Website Resmi](https://axis-competition.github.io/axis-2026/) &nbsp;&nbsp; [Hasil Kompetisi](https://axis-competition.github.io/axis-2026/#pengumuman) &nbsp;&nbsp; [Guidebook](https://axis-competition.github.io/axis-2026/guidebook.html)
+[Profil AXIS](https://github.com/axis-competition/organization-profile) &nbsp;&nbsp; [Website Resmi](https://axis-competition.github.io/axis-2026/) &nbsp;&nbsp; [Hasil Kompetisi](https://axis-competition.github.io/axis-2026/#pengumuman) &nbsp;&nbsp; [Guidebook](https://axis-competition.github.io/axis-2026/guidebook.html)
 
 `BATCH 1 TELAH SELESAI`
 
@@ -54,6 +54,7 @@ Rangkuman kegiatan, karya pemenang, dewan juri, rubrik penilaian, serta rekap ni
 
 | Repositori | Deskripsi |
 | :--- | :--- |
+| [organization-profile](https://github.com/axis-competition/organization-profile) | Profil kelembagaan, visi, misi, rekam jejak, dan arah pengembangan AXIS. |
 | [axis-2026](https://github.com/axis-competition/axis-2026) | Website resmi dan arsip penyelenggaraan AXIS 2026. |
 | [submission-template](https://github.com/axis-competition/submission-template) | Template standar struktur proyek dan dokumentasi pengumpulan karya. |
 
