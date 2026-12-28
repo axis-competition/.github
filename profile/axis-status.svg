@@ -1,92 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="880" height="64" role="img" aria-label="AXIS 2026 Status Masa Penjurian">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050505"/>
-      <stop offset="50%" stop-color="#0d0d0d"/>
-      <stop offset="100%" stop-color="#050505"/>
-    </linearGradient>
-    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="878" height="62" rx="10"/>
-    </clipPath>
-    <style>
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
-      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
-      .phrase { opacity: 0; }
-      .p1 { animation: cycle1 12s infinite ease-in-out; }
-      .p2 { animation: cycle2 12s infinite ease-in-out; }
-      .p3 { animation: cycle3 12s infinite ease-in-out; }
-      .blink { animation: cursorBlink 1s step-end infinite; }
-      .sweep { animation: sweepMove 4.5s linear infinite; }
-
-      @keyframes cycle1 {
-        0%, 3% { opacity: 0; transform: translateY(6px); }
-        7%, 29% { opacity: 1; transform: translateY(0); }
-        33%, 100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes cycle2 {
-        0%, 33% { opacity: 0; transform: translateY(6px); }
-        37%, 62% { opacity: 1; transform: translateY(0); }
-        66%, 100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes cycle3 {
-        0%, 66% { opacity: 0; transform: translateY(6px); }
-        70%, 95% { opacity: 1; transform: translateY(0); }
-        100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes cursorBlink {
-        0%, 50% { opacity: 1; }
-        50.01%, 100% { opacity: 0; }
-      }
-      @keyframes sweepMove {
-        0% { transform: translateX(-220px); }
-        100% { transform: translateX(920px); }
-      }
-    </style>
-  </defs>
-
-  <rect x="1" y="1" width="878" height="62" rx="10" fill="url(#bgGrad)" stroke="#262626" stroke-width="1.2"/>
-
-  <g clip-path="url(#cardClip)">
-    <rect class="sweep" x="0" y="1" width="220" height="1.5" fill="url(#sweepGrad)"/>
-    <rect class="sweep" x="0" y="61.5" width="220" height="1.5" fill="url(#sweepGrad)"/>
-  </g>
-
-  <!-- Live status badge -->
-  <rect x="16" y="17" width="204" height="30" rx="15" fill="#141414" stroke="#3a2f16" stroke-width="1"/>
-  <circle cx="31" cy="32" r="4" fill="none" stroke="#f59e0b" stroke-width="1.5">
-    <animate attributeName="r" values="4;11" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="31" cy="32" r="4" fill="#f59e0b"/>
-  <text x="44" y="36" fill="#fde68a" font-size="11" font-weight="600" letter-spacing="0.5" class="mono">PENJURIAN · 26–27 DES</text>
-
-  <!-- Separator -->
-  <line x1="234" y1="20" x2="234" y2="44" stroke="#262626" stroke-width="1"/>
-
-  <!-- Animated cycling phrases -->
-  <g class="phrase p1">
-    <text x="250" y="37" fill="#ffffff" font-size="14.5" font-weight="600" letter-spacing="0.2" class="sans">
-      Batch 1 · Frontend Development Competition · GALAKSI 2026
-    </text>
-  </g>
-  <g class="phrase p2">
-    <text x="250" y="37" fill="#fde68a" font-size="14.5" font-weight="600" letter-spacing="0.2" class="sans">
-      Masa Penjurian Berlangsung · 45 Tim · 16 Perguruan Tinggi
-    </text>
-  </g>
-  <g class="phrase p3">
-    <text x="250" y="37" fill="#ffffff" font-size="14.5" font-weight="600" letter-spacing="0.2" class="sans">
-      Pengumuman Pemenang · Senin, 28 Desember 2026 (GALAKSI 2026)
-    </text>
-  </g>
-
-  <!-- Right terminal tag + cursor -->
-  <text x="860" y="36" text-anchor="end" fill="#737373" font-size="12" class="mono">
-    &lt;AXIS /&gt;<tspan class="blink" fill="#ffffff">_</tspan>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 92" width="880" height="92" role="img" aria-labelledby="status-title">
+  <title id="status-title">AXIS 2026 Batch 1 telah selesai</title>
+  <rect x="1" y="1" width="878" height="90" rx="12" fill="#101010" stroke="#333"/>
+  <rect x="18" y="19" width="210" height="54" rx="7" fill="#ebebeb"/>
+  <path d="M34 46l6 6 12-14" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="43" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#111">BATCH 1</text>
+  <text x="61" y="59" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#111">SELESAI</text>
+  <text x="255" y="40" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="17">AXIS 2026</text>
+  <text x="255" y="61" fill="#bdbdbd" font-family="Arial,sans-serif" font-size="12">Pengumuman pemenang 28 Desember 2026</text>
+  <text x="851" y="40" fill="#f4f4f4" text-anchor="end" font-family="Arial,sans-serif" font-weight="700" font-size="17">45 TIM</text>
+  <text x="851" y="61" fill="#bdbdbd" text-anchor="end" font-family="Arial,sans-serif" font-size="12">16 perguruan tinggi</text>
 </svg>
